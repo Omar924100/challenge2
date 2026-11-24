@@ -1,0 +1,8 @@
+# Secrets / solution — jamais sur un repo public
+SOLUTION.md
+writeup/
+solve.py
+.env
+flag.txt
+__pycache__/
+*.pyc
